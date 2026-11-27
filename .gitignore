@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# 运行产物
+reports/*.md
+!reports/.gitkeep
+*.log
+json.txt
+
+# 环境
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

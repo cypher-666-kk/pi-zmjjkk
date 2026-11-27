@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "vuln-scanner": {
+      "command": "python",
+      "args": ["mcp_servers/scanner_server.py"]
+    },
+    "report-writer": {
+      "command": "python",
+      "args": ["mcp_servers/report_server.py"]
+    }
+  }
+}
